@@ -161,12 +161,12 @@ const rounds: Round[] = [
     },
     {
       drDate: "4/18",
-      drDetails: "應收帳款－張先生",
+      drDetails: "應收貨款－張先生",
       drDisc: "40",
       cashDr: "1,960",
       bankDr: "",
       crDate: "4/25",
-      crDetails: "應付帳款－陳先生",
+      crDetails: "應付貨款－陳先生",
       crDisc: "30",
       cashCr: "",
       bankCr: "1,470",
@@ -382,7 +382,7 @@ const rounds: Round[] = [
         cashDr: "",
         bankDr: "",
         crDate: "4/10",
-        crDetails: "應付帳款- A公司",
+        crDetails: "應付貨款- A公司",
         crDisc: "",
         cashCr: "1,000",
         bankCr: "",
@@ -402,7 +402,7 @@ const rounds: Round[] = [
       },
       {
         drDate: "4/18",
-        drDetails: "應收帳款－陳小姐",
+        drDetails: "應收貨款－陳小姐",
         drDisc: "30",
         cashDr: "",
         bankDr: "1,470",
@@ -426,7 +426,7 @@ const rounds: Round[] = [
       "4月12日：以現金支付運費$60。",
       "4月18日：現金銷貨$600。",
       "4月25日：以現金支付雜費$100。",
-      "4月28日：收到周小姐的支票$490，並給予銷貨折扣$10。",
+      "4月28日：收到周小姐的支票$490。",
       "4月30日：周小姐的支票因文字與數字的金額不同，被銀行拒絕兌現。",
     ],
     answer:
@@ -482,8 +482,8 @@ const rounds: Round[] = [
       },
       {
         drDate: "4/28",
-        drDetails: "周小姐",
-        drDisc: "10",
+        drDetails: "應付貨款-周小姐",
+        drDisc: "",
         cashDr: "",
         bankDr: "490",
         crDate: "4/30",
@@ -510,7 +510,7 @@ const rounds: Round[] = [
       "4月25日：收到何先生支票$980，並給予銷貨折扣$50。",
     ],
     answer:
-      "正確答案為4月25日借方的「銀行 980」一格。扣除銷貨折扣後，正確金額應為$960。",
+      "正確答案為4月25日借方的折扣一格。給予銷貨折扣卻沒有正確記帳。",
     rows: [
       {
         drDate: "4/1",
@@ -563,7 +563,7 @@ const rounds: Round[] = [
       {
         drDate: "4/25",
         drDetails: "應收貨款－何先生",
-        drDisc: "50",
+        drDisc: "",
         cashDr: "",
         bankDr: "980",
         crDate: "",
@@ -571,7 +571,7 @@ const rounds: Round[] = [
         crDisc: "",
         cashCr: "",
         bankCr: "",
-        wrongCell: "bankDr",
+        wrongCell: "drDisc",
       },
     ],
   },
